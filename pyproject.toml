@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sketchsync"
+version = "0.1.0"
+description = "A real-time collaborative whiteboard: draw together, see each other's cursors live."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Vaibhava Raj Vaidhya" }]
+license = { text = "MIT" }
+dependencies = [
+    "flask>=3.0",
+    "flask-socketio>=5.3",
+    "simple-websocket>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+sketchsync = "sketchsync.app:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sketchsync"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

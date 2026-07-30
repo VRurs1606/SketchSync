@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SketchSync — collaborative whiteboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand">✎ SketchSync</div>
+
+    <div class="tool">
+      <span class="tool-label">Colour</span>
+      <div id="swatches" class="swatches"></div>
+      <input type="color" id="customColor" value="#222222" title="Custom colour" />
+    </div>
+
+    <div class="tool">
+      <label class="tool-label" for="brush">Brush</label>
+      <input type="range" id="brush" min="1" max="40" value="4" />
+      <span id="brushValue" class="brush-value">4</span>
+    </div>
+
+    <div class="tool presence">
+      <span class="tool-label">Online</span>
+      <span id="userCount" class="badge">1</span>
+    </div>
+
+    <div id="status" class="status status--connecting">connecting…</div>
+  </header>
+
+  <main class="stage">
+    <canvas id="board"></canvas>
+    <div id="cursors" class="cursors"></div>
+  </main>
+
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="/static/canvas.js"></script>
+</body>
+</html>
