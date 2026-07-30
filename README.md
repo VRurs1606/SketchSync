@@ -21,8 +21,8 @@ JavaScript + `<canvas>` on the client. No build step, no frontend framework.
 
 ```powershell
 # 1. clone and enter
-git clone https://github.com/VRurs1606/sketchsync.git
-cd sketchsync
+git clone https://github.com/VRurs1606/sketchSync.git
+cd sketchSync
 
 # 2. create + activate a virtual environment
 py -m venv .venv
@@ -32,7 +32,7 @@ py -m venv .venv
 py -m pip install -e ".[dev]"
 
 # 4. run
-sketchsync
+sketchSync
 ```
 
 Then open <http://localhost:5000> in **two** browser windows and draw in one —
